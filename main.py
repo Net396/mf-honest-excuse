@@ -2,6 +2,7 @@
 
 Too honest to be safe, but recognisable: the easy part got
 polished for two days, the hard part got feared for one.
+It might even get him off the hook: it is too specific to invent.
 """
 import os
 
